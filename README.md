@@ -24,7 +24,7 @@ Hugging Face is the source: model cards, issues and discussions live there.
 | [empiriolabsai/decision-index-results-aplomb-1](https://huggingface.co/datasets/empiriolabsai/decision-index-results-aplomb-1) | [empiriolabs/decision-index-results-aplomb-1](https://www.modelscope.cn/datasets/empiriolabs/decision-index-results-aplomb-1) | `757b388ac227` |
 | [empiriolabsai/aplomb-1](https://huggingface.co/empiriolabsai/aplomb-1) | [empiriolabs/aplomb-1](https://www.modelscope.cn/models/empiriolabs/aplomb-1) (gated) | `1225d382f51a` |
 | [empiriolabsai/aplomb-2](https://huggingface.co/empiriolabsai/aplomb-2) | [empiriolabs/aplomb-2](https://www.modelscope.cn/models/empiriolabs/aplomb-2) | `7fd771706f65` |
-| [empiriolabsai/aplomb-2-large](https://huggingface.co/empiriolabsai/aplomb-2-large) | [empiriolabs/aplomb-2-large](https://www.modelscope.cn/models/empiriolabs/aplomb-2-large) | `d02a19e786ea` |
+| [empiriolabsai/aplomb-2-large](https://huggingface.co/empiriolabsai/aplomb-2-large) | [empiriolabs/aplomb-2-large](https://www.modelscope.cn/models/empiriolabs/aplomb-2-large) | `164b15a5188b` |
 | [empiriolabsai/canora-dutch](https://huggingface.co/empiriolabsai/canora-dutch) | [empiriolabs/canora-dutch](https://www.modelscope.cn/models/empiriolabs/canora-dutch) | `4a4920ea737f` |
 | [empiriolabsai/canora-french](https://huggingface.co/empiriolabsai/canora-french) | [empiriolabs/canora-french](https://www.modelscope.cn/models/empiriolabs/canora-french) | `ad819cc01178` |
 | [empiriolabsai/canora-german](https://huggingface.co/empiriolabsai/canora-german) | [empiriolabs/canora-german](https://www.modelscope.cn/models/empiriolabs/canora-german) | `eae7fd96ecb3` |

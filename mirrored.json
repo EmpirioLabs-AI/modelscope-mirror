@@ -31,7 +31,7 @@
   },
   "models/aplomb-2-large": {
     "access": "public",
-    "hf_sha": "d02a19e786eae8fa3292b0771158e5af98c9bc5a",
+    "hf_sha": "164b15a5188b99c59a093b41b4e3fb2f802e586e",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/aplomb-2-large",
     "state": "in-sync"
   },
