@@ -17,6 +17,12 @@
     "modelscope": "https://www.modelscope.cn/datasets/empiriolabs/decision-index-results-aplomb-1",
     "state": "in-sync"
   },
+  "models/Qwen4-35B-A3B-NVFP4": {
+    "access": "public",
+    "hf_sha": "49daaa4ab7e31807baa687a7656ae2ee88c3a361",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen4-35B-A3B-NVFP4",
+    "state": "in-sync"
+  },
   "models/aplomb-1": {
     "access": "gated",
     "hf_sha": "1225d382f51a29d04c888cdadc8b94f21261c7b2",
