@@ -44,6 +44,15 @@ class PureFunctions(unittest.TestCase):
         for no_license in ({}, {"cardData": {}}, {"cardData": {"license": ""}}, {"cardData": {"license": ["mit"]}}):
             self.assertIn("no license", mirror.skip_reason({"private": False, "gated": False, **no_license}))
 
+    def test_a_copy_of_another_projects_model_is_not_copied(self):
+        public = {"private": False, "gated": False, "disabled": False}
+        for tags in (["mirror"], ["nvfp4", "Mirror"], [" mirror "]):
+            reason = mirror.skip_reason({**public, "cardData": {"license": "apache-2.0", "tags": tags}})
+            self.assertIn("another project's model", reason)
+        for tags in (None, [], ["nvfp4", "mirrored-speech"], "mirror", [1, None]):
+            card = {"license": "apache-2.0", **({} if tags is None else {"tags": tags})}
+            self.assertIsNone(mirror.skip_reason({**public, "cardData": card}))
+
     def test_a_custom_license_carries_its_name_and_link(self):
         info = {"cardData": {"license": "other", "license_name": "aplomb", "license_link": "LICENSE.md"}}
         self.assertEqual(mirror.card_license(info),

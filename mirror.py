@@ -261,6 +261,10 @@ def as_studio(source: dict[str, dict], contents: dict[str, bytes]) -> None:
     source["README.md"] = {"size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "lfs": False}
 
 
+# The card tag of a repository that holds another project's model unchanged: never copied.
+MIRROR_TAG = "mirror"
+
+
 def skip_reason(info: dict) -> str | None:
     """Why a repository is not copied, or None when it is."""
     if info.get("private") is not False:
@@ -278,6 +282,11 @@ def skip_reason(info: dict) -> str | None:
     card = info.get("cardData") or {}
     if not isinstance(card.get("license"), str) or not card["license"].strip():
         return "no license on its Hugging Face card"
+    # A byte-identical copy of another project's model, kept so that model stays downloadable, is credited to its
+    # creator on the Hub; a ModelScope copy under our account would present it as ours (owner, 2026-12-11).
+    tags = card.get("tags")
+    if isinstance(tags, list) and any(isinstance(t, str) and t.strip().lower() == MIRROR_TAG for t in tags):
+        return f"a copy of another project's model (its card is tagged {MIRROR_TAG})"
     return None
 
 

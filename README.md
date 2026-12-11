@@ -10,7 +10,8 @@ Every public model and dataset of the `empiriolabsai` organization on Hugging Fa
 is copied to a repository of the same name under `empiriolabs` on ModelScope. Each file on ModelScope has the same
 SHA-256 as on Hugging Face, and a file removed from Hugging Face is removed from ModelScope. A gated repository is
 copied gated, with the same approval mode. Each static Space becomes a static Studio of the same name, with the same
-files and a card written in ModelScope's format. The copies are checked every six hours.
+files and a card written in ModelScope's format. A repository whose card is tagged `mirror` holds another
+project's model unchanged and is not copied. The copies are checked every six hours.
 
 Hugging Face is the source: model cards, issues and discussions live there.
 
