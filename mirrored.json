@@ -17,11 +17,59 @@
     "modelscope": "https://www.modelscope.cn/datasets/empiriolabs/decision-index-results-aplomb-1",
     "state": "in-sync"
   },
+  "models/Gemma-4-26B-A4B-NVFP4": {
+    "hf_sha": "121a7283a1c6a307724d74ca2651a6c9f8348dc4",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Gemma-4-26B-A4B-NVFP4",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Muse-Glimmer-30B": {
+    "hf_sha": "b656a72af7b4e56236b915ecd26c6811845dd94e",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-30B",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Muse-Glimmer-30B-assistant": {
+    "hf_sha": "695817d63f8984910b616c903035571c78a466ba",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-30B-assistant",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Muse-Glimmer-NVFP4": {
+    "hf_sha": "adcca6e172d6b2eacc97b8182cfcb8cd2613e0f6",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-NVFP4",
+    "reason": "no license on its Hugging Face card",
+    "state": "skipped"
+  },
+  "models/Qwen3.5-4B": {
+    "hf_sha": "ad43bae092d8b5aed5976a5983261d8029bf8190",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.5-4B",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Qwen3.5-9B": {
+    "hf_sha": "840472e04dae9fb868de892ff4a634006dfb02d9",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.5-9B",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Qwen3.6-35B-A3B-Escha-W2": {
+    "hf_sha": "739abea539785631e22e64c89901594ffbabb07e",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.6-35B-A3B-Escha-W2",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Qwen3.8-27B-NVFP4": {
+    "hf_sha": "36f1eb71c90507aa203f01ed55165f2be96ab58a",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.8-27B-NVFP4",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
   "models/Qwen4-35B-A3B-NVFP4": {
-    "access": "public",
-    "hf_sha": "49daaa4ab7e31807baa687a7656ae2ee88c3a361",
+    "hf_sha": "34078f1f832c5402de65b2d5c43a6efca19b4102",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen4-35B-A3B-NVFP4",
-    "state": "in-sync"
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
   },
   "models/aplomb-1": {
     "access": "gated",
@@ -107,11 +155,23 @@
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/canora-turkish",
     "state": "in-sync"
   },
+  "models/escha-runtime-qwen3moe": {
+    "hf_sha": "4051f01b7b3bc92230523923cccbc466c71021ae",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/escha-runtime-qwen3moe",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
   "models/finance-sentiment": {
     "access": "public",
     "hf_sha": "3a8b18872151f58967817b3232d914d4078635fb",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/finance-sentiment",
     "state": "in-sync"
+  },
+  "models/gemma-4-26B-A4B-it-assistant": {
+    "hf_sha": "778139ac7f62ea85b8810f40cda1f40897c530c2",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/gemma-4-26B-A4B-it-assistant",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
   },
   "models/speaker-age": {
     "access": "public",
