@@ -18,55 +18,55 @@
     "state": "in-sync"
   },
   "models/Gemma-4-26B-A4B-NVFP4": {
-    "hf_sha": "121a7283a1c6a307724d74ca2651a6c9f8348dc4",
+    "hf_sha": "add251266c94e925a75fb4520ec3e4bcc9920636",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Gemma-4-26B-A4B-NVFP4",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Muse-Glimmer-30B": {
-    "hf_sha": "b656a72af7b4e56236b915ecd26c6811845dd94e",
+    "hf_sha": "deb5a4195a0f74425cbee1daed2362781a39d11a",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-30B",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Muse-Glimmer-30B-assistant": {
-    "hf_sha": "695817d63f8984910b616c903035571c78a466ba",
+    "hf_sha": "5717e4ae5550866cc50fd914515f81fb6772fd85",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-30B-assistant",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Muse-Glimmer-NVFP4": {
-    "hf_sha": "adcca6e172d6b2eacc97b8182cfcb8cd2613e0f6",
+    "hf_sha": "96df6eb260f3f89c405b347a4f0e49216f48c9e0",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-NVFP4",
     "reason": "no license on its Hugging Face card",
     "state": "skipped"
   },
   "models/Qwen3.5-4B": {
-    "hf_sha": "ad43bae092d8b5aed5976a5983261d8029bf8190",
+    "hf_sha": "02966f8fb2ca14dd7d5ef0a8550522353f0cc0d3",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.5-4B",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Qwen3.5-9B": {
-    "hf_sha": "840472e04dae9fb868de892ff4a634006dfb02d9",
+    "hf_sha": "e30ef4021a201110e1eae6149965d257afb19ae0",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.5-9B",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Qwen3.6-35B-A3B-Escha-W2": {
-    "hf_sha": "739abea539785631e22e64c89901594ffbabb07e",
+    "hf_sha": "4aa607d811123c52455b7770312d017164a001ed",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.6-35B-A3B-Escha-W2",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Qwen3.8-27B-NVFP4": {
-    "hf_sha": "36f1eb71c90507aa203f01ed55165f2be96ab58a",
+    "hf_sha": "d15041565f9a413e93c51e3e3de3318f4d11dd3f",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen3.8-27B-NVFP4",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
   "models/Qwen4-35B-A3B-NVFP4": {
-    "hf_sha": "34078f1f832c5402de65b2d5c43a6efca19b4102",
+    "hf_sha": "e991b5e3d8354b6a9bb2296d638c0f3845454bc4",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Qwen4-35B-A3B-NVFP4",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
@@ -156,7 +156,7 @@
     "state": "in-sync"
   },
   "models/escha-runtime-qwen3moe": {
-    "hf_sha": "4051f01b7b3bc92230523923cccbc466c71021ae",
+    "hf_sha": "61a77a62c3f6067811ee20fad5e66b27c1852ec3",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/escha-runtime-qwen3moe",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
@@ -168,7 +168,7 @@
     "state": "in-sync"
   },
   "models/gemma-4-26B-A4B-it-assistant": {
-    "hf_sha": "778139ac7f62ea85b8810f40cda1f40897c530c2",
+    "hf_sha": "5e24296da1dc54ece70f281d0c8be7555a69c8cf",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/gemma-4-26B-A4B-it-assistant",
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
