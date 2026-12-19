@@ -23,6 +23,18 @@
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
+  "models/Muse-Glimmer-1.5-30B-NVFP4": {
+    "hf_sha": "62d1a531c5257113faf5787fa9342c26208cf3ab",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-1.5-30B-NVFP4",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
+  "models/Muse-Glimmer-1.5-30B-NVFP4-assistant": {
+    "hf_sha": "28162141af43b49a954fc25e05cc90618587bafa",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-1.5-30B-NVFP4-assistant",
+    "reason": "a copy of another project's model (its card is tagged mirror)",
+    "state": "skipped"
+  },
   "models/Muse-Glimmer-30B": {
     "hf_sha": "deb5a4195a0f74425cbee1daed2362781a39d11a",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/Muse-Glimmer-30B",
