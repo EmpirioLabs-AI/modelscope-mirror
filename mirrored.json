@@ -197,6 +197,13 @@
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/speaker-gender",
     "state": "in-sync"
   },
+  "models/spoken-language-id": {
+    "access": "public",
+    "hf_sha": "2a55b2ef340f5eeb7c43334888e754c379690600",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/spoken-language-id",
+    "reason": "not on ModelScope yet",
+    "state": "sync"
+  },
   "spaces/canora-text-to-speech": {
     "access": "public",
     "hf_sha": "6a813523e3a350d0e2eb202cfeb0051dca14fdd6",
@@ -205,7 +212,7 @@
   },
   "spaces/speech-and-text-classifiers": {
     "access": "public",
-    "hf_sha": "bd047f6dd28f5e723c9e716c9f4214bf32bbbfc6",
+    "hf_sha": "76a452ae5bdb402c52388e38a5fcdb883f2d0e0c",
     "modelscope": "https://www.modelscope.cn/studios/empiriolabs/speech-and-text-classifiers",
     "state": "in-sync"
   }
