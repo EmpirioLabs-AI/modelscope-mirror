@@ -209,6 +209,12 @@
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/spoken-language-id",
     "state": "in-sync"
   },
+  "models/toxicity-guard": {
+    "access": "public",
+    "hf_sha": "63b07afba4c6dc8dd035c6b2bb3a96b153e92069",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/toxicity-guard",
+    "state": "in-sync"
+  },
   "spaces/canora-text-to-speech": {
     "access": "public",
     "hf_sha": "6a813523e3a350d0e2eb202cfeb0051dca14fdd6",
@@ -217,7 +223,7 @@
   },
   "spaces/speech-and-text-classifiers": {
     "access": "public",
-    "hf_sha": "76a452ae5bdb402c52388e38a5fcdb883f2d0e0c",
+    "hf_sha": "5533d493e5b883c33936a6e30355caee50d0c62b",
     "modelscope": "https://www.modelscope.cn/studios/empiriolabs/speech-and-text-classifiers",
     "state": "in-sync"
   }
