@@ -167,6 +167,12 @@
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/canora-turkish",
     "state": "in-sync"
   },
+  "models/code-language-id": {
+    "access": "public",
+    "hf_sha": "d47455d536ff5ffd0041d737a28a3de17b98445f",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/code-language-id",
+    "state": "in-sync"
+  },
   "models/escha-runtime-qwen3moe": {
     "hf_sha": "61a77a62c3f6067811ee20fad5e66b27c1852ec3",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/escha-runtime-qwen3moe",
@@ -229,7 +235,7 @@
   },
   "spaces/speech-and-text-classifiers": {
     "access": "public",
-    "hf_sha": "d55fea3cbb106f714d89b1fcb0d4acff22968430",
+    "hf_sha": "db3ef241a809bb9edafbfead487223c5ce4c413c",
     "modelscope": "https://www.modelscope.cn/studios/empiriolabs/speech-and-text-classifiers",
     "state": "in-sync"
   }
