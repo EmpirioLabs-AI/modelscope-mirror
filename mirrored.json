@@ -209,6 +209,12 @@
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/spoken-language-id",
     "state": "in-sync"
   },
+  "models/text-language-id": {
+    "access": "public",
+    "hf_sha": "a11d99f913f8ac86f46bcb9d00ba5497ee0e06b5",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/text-language-id",
+    "state": "in-sync"
+  },
   "models/toxicity-guard": {
     "access": "public",
     "hf_sha": "63b07afba4c6dc8dd035c6b2bb3a96b153e92069",
@@ -223,7 +229,7 @@
   },
   "spaces/speech-and-text-classifiers": {
     "access": "public",
-    "hf_sha": "5533d493e5b883c33936a6e30355caee50d0c62b",
+    "hf_sha": "d55fea3cbb106f714d89b1fcb0d4acff22968430",
     "modelscope": "https://www.modelscope.cn/studios/empiriolabs/speech-and-text-classifiers",
     "state": "in-sync"
   }
