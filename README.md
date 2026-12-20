@@ -38,6 +38,7 @@ Hugging Face is the source: model cards, issues and discussions live there.
 | [empiriolabsai/canora-spanish](https://huggingface.co/empiriolabsai/canora-spanish) | [empiriolabs/canora-spanish](https://www.modelscope.cn/models/empiriolabs/canora-spanish) | `37d88fb270e7` |
 | [empiriolabsai/canora-turkish](https://huggingface.co/empiriolabsai/canora-turkish) | [empiriolabs/canora-turkish](https://www.modelscope.cn/models/empiriolabs/canora-turkish) | `26d21703451b` |
 | [empiriolabsai/finance-sentiment](https://huggingface.co/empiriolabsai/finance-sentiment) | [empiriolabs/finance-sentiment](https://www.modelscope.cn/models/empiriolabs/finance-sentiment) | `3a8b18872151` |
+| [empiriolabsai/punctuation-restoration](https://huggingface.co/empiriolabsai/punctuation-restoration) | [empiriolabs/punctuation-restoration](https://www.modelscope.cn/models/empiriolabs/punctuation-restoration) | `554a398bc0d2` |
 | [empiriolabsai/speaker-age](https://huggingface.co/empiriolabsai/speaker-age) | [empiriolabs/speaker-age](https://www.modelscope.cn/models/empiriolabs/speaker-age) | `ce82c3d204c6` |
 | [empiriolabsai/speaker-gender](https://huggingface.co/empiriolabsai/speaker-gender) | [empiriolabs/speaker-gender](https://www.modelscope.cn/models/empiriolabs/speaker-gender) | `ba8aead476ae` |
 | [empiriolabsai/spoken-language-id](https://huggingface.co/empiriolabsai/spoken-language-id) | [empiriolabs/spoken-language-id](https://www.modelscope.cn/models/empiriolabs/spoken-language-id) | `2a55b2ef340f` |

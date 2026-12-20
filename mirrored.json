@@ -185,6 +185,12 @@
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
+  "models/punctuation-restoration": {
+    "access": "public",
+    "hf_sha": "554a398bc0d2523b4f5ae1456be6a0529a8239ae",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/punctuation-restoration",
+    "state": "in-sync"
+  },
   "models/speaker-age": {
     "access": "public",
     "hf_sha": "ce82c3d204c68fb8e1379c382eee90e74b963d65",
