@@ -201,8 +201,7 @@
     "access": "public",
     "hf_sha": "2a55b2ef340f5eeb7c43334888e754c379690600",
     "modelscope": "https://www.modelscope.cn/models/empiriolabs/spoken-language-id",
-    "reason": "not on ModelScope yet",
-    "state": "sync"
+    "state": "in-sync"
   },
   "spaces/canora-text-to-speech": {
     "access": "public",
