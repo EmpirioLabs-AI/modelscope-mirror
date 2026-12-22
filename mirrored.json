@@ -83,6 +83,12 @@
     "reason": "a copy of another project's model (its card is tagged mirror)",
     "state": "skipped"
   },
+  "models/ai-image-detector": {
+    "access": "public",
+    "hf_sha": "d60fa17e286aaddf4e51fb1eeb82db2ecdf8f0ce",
+    "modelscope": "https://www.modelscope.cn/models/empiriolabs/ai-image-detector",
+    "state": "in-sync"
+  },
   "models/aplomb-1": {
     "access": "gated",
     "hf_sha": "1225d382f51a29d04c888cdadc8b94f21261c7b2",
@@ -237,6 +243,12 @@
     "access": "public",
     "hf_sha": "db3ef241a809bb9edafbfead487223c5ce4c413c",
     "modelscope": "https://www.modelscope.cn/studios/empiriolabs/speech-and-text-classifiers",
+    "state": "in-sync"
+  },
+  "spaces/vision-models": {
+    "access": "public",
+    "hf_sha": "c0f2010f96d091ac5f552f484a20abe1e10d637a",
+    "modelscope": "https://www.modelscope.cn/studios/empiriolabs/vision-models",
     "state": "in-sync"
   }
 }
